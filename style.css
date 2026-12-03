@@ -242,3 +242,9 @@
 .post-cover.has-facade.playing { aspect-ratio: auto; height: 600px; cursor: auto; }
 .post-cover.has-facade.playing .embed-frame { top: 0; pointer-events: auto; }
 .post-cover.has-facade.playing::before, .post-cover.has-facade.playing svg, .post-cover.has-facade.playing .cov-tag, .post-cover.has-facade.playing .cov-cta { display: none !important; }
+
+/* Mobile-only layout: on desktop the app stays phone-sized and centered. */
+.bf-root .aside { display: none !important; }
+.bf-root .desk { gap: 0; padding-block: 0; }
+.bf-root .device { max-width: 430px; height: min(100%, 900px); }
+@media (max-width: 760px) { .bf-root .device { max-width: none; height: 100%; } }
