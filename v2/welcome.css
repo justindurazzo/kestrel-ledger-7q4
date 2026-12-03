@@ -28,3 +28,10 @@
 #welcome .wl-next { background: #f5d6d2; color: #15120f; border: 0; min-height: 60px; padding: 12px 26px; font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-weight: 800; font-stretch: 62%; text-transform: uppercase; font-size: 18px; letter-spacing: 0.01em; cursor: pointer; font-variation-settings: "wdth" 62; }
 #welcome :focus-visible { outline: 2px solid #f5d6d2; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { #welcome .wl-logo span, #welcome .wl-logo .dot, #welcome .wl-hint { animation-duration: 0.01s; animation-delay: 0s; } #welcome, #welcome .wl-stage { transition: none; } }
+
+/* Next sits right under the thing you answer. Phone-sized column on desktop. */
+#welcome .wl-step { justify-content: flex-start; padding-top: clamp(28px, 12vh, 110px); }
+#welcome .wl-foot { flex-direction: column-reverse; align-items: stretch; border-top: 0; padding: 6px 0 0; gap: 4px; }
+#welcome .wl-foot .wl-next { width: 100%; }
+#welcome .wl-foot .wl-skip { align-self: center; }
+@media (min-width: 761px) { #welcome { inset: 0 auto; left: 0; right: 0; margin: 0 auto; width: 430px; border-left: 1px solid #4a403d; border-right: 1px solid #4a403d; } }

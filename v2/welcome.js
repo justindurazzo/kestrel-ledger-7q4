@@ -80,8 +80,8 @@
       st.appendChild(h);
       var next = function () { ans.name = inp.value.trim(); step2(); };
       inp.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); next(); } });
+      st.appendChild(foot("Next", next, function () { ans.name = ""; step2(); }));
       stage.appendChild(st);
-      stage.appendChild(foot("Next", next, function () { ans.name = ""; step2(); }));
     });
   }
 
@@ -105,8 +105,8 @@
         chips.appendChild(b);
       });
       st.appendChild(chips);
+      st.appendChild(foot("Next", step3, function () { ans.reason = ""; step3(); }));
       stage.appendChild(st);
-      stage.appendChild(foot("Next", step3, function () { ans.reason = ""; step3(); }));
     });
   }
 
@@ -131,8 +131,8 @@
         chips.appendChild(b);
       });
       st.appendChild(chips);
+      st.appendChild(foot("Start", finish, function () { ans.topics = []; finish(); }));
       stage.appendChild(st);
-      stage.appendChild(foot("Start", finish, function () { ans.topics = []; finish(); }));
     });
   }
 
